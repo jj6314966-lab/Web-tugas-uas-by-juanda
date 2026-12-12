@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jadwal Acara | TiketinKonser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-hal="jadwal">
+  <header class="atas">
+    <a class="logo" href="index.html">Tiketin<b>Konser</b></a>
+    <nav aria-label="Menu utama">
+      <a href="index.html">Konser</a>
+      <a href="tiket.html">Kategori Tiket</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="daftar.html">Daftar Pembeli</a>
+      <a href="pesan.html" class="cta">Pesan Tiket</a>
+    </nav>
+  </header>
+
+  <main class="isi">
+    <h1>Jadwal acara</h1>
+    <p>Rundown acara hari pertama dan kedua. Gerbang dibuka 2 jam sebelum pertunjukan.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab aktif" data-hari="1">Hari 1</button>
+      <button class="tab" data-hari="2">Hari 2</button>
+    </div>
+    <section id="panelJadwal" aria-live="polite"></section>
+  </main>
+
+  <footer class="bawah"><p>&copy; 2026 TiketinKonser &ndash; Proyek UAS Pemrograman Web 1</p></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

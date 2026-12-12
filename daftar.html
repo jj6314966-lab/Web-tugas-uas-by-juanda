@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar Pembeli | TiketinKonser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-hal="daftar">
+  <header class="atas">
+    <a class="logo" href="index.html">Tiketin<b>Konser</b></a>
+    <nav aria-label="Menu utama">
+      <a href="index.html">Konser</a>
+      <a href="tiket.html">Kategori Tiket</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="daftar.html">Daftar Pembeli</a>
+      <a href="pesan.html" class="cta">Pesan Tiket</a>
+    </nav>
+  </header>
+
+  <main class="isi dua">
+    <section>
+      <h1>Daftar sebagai pembeli</h1>
+      <form id="formDaftar" novalidate>
+        <label for="nama">Nama lengkap</label>
+        <input id="nama" type="text" autocomplete="name">
+        <small class="err" id="e-nama"></small>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email">
+        <small class="err" id="e-email"></small>
+
+        <label for="hp">Nomor HP</label>
+        <input id="hp" type="tel" placeholder="08xxxxxxxxxx">
+        <small class="err" id="e-hp"></small>
+
+        <label class="cek"><input id="setuju" type="checkbox"> Saya setuju dengan syarat &amp; ketentuan pembelian</label>
+        <small class="err" id="e-setuju"></small>
+
+        <button class="tombol" type="submit">Daftar</button>
+        <p id="notif" class="notif" role="status"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Pembeli terdaftar</h2>
+      <div class="tabel-wrap">
+        <table>
+          <thead><tr><th>Nama</th><th>Email</th><th>HP</th></tr></thead>
+          <tbody id="tbPembeli"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bawah"><p>&copy; 2026 TiketinKonser &ndash; Proyek UAS Pemrograman Web 1</p></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

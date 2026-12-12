@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konser | TiketinKonser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-hal="beranda">
+  <header class="atas">
+    <a class="logo" href="index.html">Tiketin<b>Konser</b></a>
+    <nav aria-label="Menu utama">
+      <a href="index.html">Konser</a>
+      <a href="tiket.html">Kategori Tiket</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="daftar.html">Daftar Pembeli</a>
+      <a href="pesan.html" class="cta">Pesan Tiket</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Satu tiket, satu malam yang diingat.</h1>
+      <p>Lihat konser yang akan datang, pilih kategori tiket, lalu pesan dalam beberapa menit.</p>
+      <a class="tombol" href="pesan.html">Pesan tiket sekarang</a>
+    </section>
+
+    <section class="isi">
+      <h2>Konser mendatang</h2>
+      <div class="cari-bar">
+        <label for="cari" class="sr">Cari konser</label>
+        <input id="cari" type="search" placeholder="Cari nama konser, artis, atau lokasi">
+        <div class="filters" role="group" aria-label="Filter genre">
+          <button class="filter aktif" data-genre="Semua">Semua</button>
+          <button class="filter" data-genre="Pop">Pop</button>
+          <button class="filter" data-genre="Rock">Rock</button>
+          <button class="filter" data-genre="Jazz">Jazz</button>
+        </div>
+      </div>
+      <div id="daftarKonser" class="grid"></div>
+      <p id="kosong" class="info" hidden>Tidak ada konser yang cocok. Coba kata kunci lain.</p>
+    </section>
+  </main>
+
+  <footer class="bawah"><p>&copy; 2026 TiketinKonser &ndash; Proyek UAS Pemrograman Web 1</p></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

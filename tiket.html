@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kategori Tiket | TiketinKonser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-hal="tiket">
+  <header class="atas">
+    <a class="logo" href="index.html">Tiketin<b>Konser</b></a>
+    <nav aria-label="Menu utama">
+      <a href="index.html">Konser</a>
+      <a href="tiket.html">Kategori Tiket</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="daftar.html">Daftar Pembeli</a>
+      <a href="pesan.html" class="cta">Pesan Tiket</a>
+    </nav>
+  </header>
+
+  <main class="isi">
+    <h1>Kategori tiket</h1>
+    <p>Pilih konser untuk melihat sisa kuota tiap kategori.</p>
+    <label for="pilihKonser">Konser</label>
+    <select id="pilihKonser"></select>
+    <div id="daftarTiket" class="grid"></div>
+  </main>
+
+  <footer class="bawah"><p>&copy; 2026 TiketinKonser &ndash; Proyek UAS Pemrograman Web 1</p></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

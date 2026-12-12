@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesan Tiket | TiketinKonser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-hal="pesan">
+  <header class="atas">
+    <a class="logo" href="index.html">Tiketin<b>Konser</b></a>
+    <nav aria-label="Menu utama">
+      <a href="index.html">Konser</a>
+      <a href="tiket.html">Kategori Tiket</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="daftar.html">Daftar Pembeli</a>
+      <a href="pesan.html" class="cta">Pesan Tiket</a>
+    </nav>
+  </header>
+
+  <main class="isi">
+    <h1>Pesan tiket</h1>
+    <div class="dua">
+      <section>
+        <form id="formPesan" novalidate>
+          <label for="pembeli">Pembeli</label>
+          <select id="pembeli"></select>
+          <small class="err" id="e-pembeli"></small>
+
+          <label for="konser">Konser</label>
+          <select id="konser"></select>
+
+          <label for="kategori">Kategori tiket</label>
+          <select id="kategori"></select>
+
+          <label for="jumlah">Jumlah tiket (maks. 5)</label>
+          <input id="jumlah" type="number" value="1" min="1" max="5">
+          <small class="err" id="e-jumlah"></small>
+
+          <p class="total">Total bayar: <strong id="total">Rp 0</strong></p>
+          <button class="tombol" type="submit">Pesan sekarang</button>
+          <p id="notif" class="notif" role="status"></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Pesanan saya</h2>
+        <div class="tabel-wrap">
+          <table>
+            <thead><tr><th>Kode</th><th>Pembeli</th><th>Konser</th><th>Tiket</th><th>Total</th><th></th></tr></thead>
+            <tbody id="tbPesanan"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bawah"><p>&copy; 2026 TiketinKonser &ndash; Proyek UAS Pemrograman Web 1</p></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
